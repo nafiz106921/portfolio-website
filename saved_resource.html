@@ -1,0 +1,222 @@
+
+<!-- saved from url=(0260)https://1667852142-atari-embeds.googleusercontent.com/embeds/16cb204cf3a9d4d223a0a3fd8b0eec5d/inner-frame-minified.html?jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.W5qDlPExdtA.O%2Fd%3D1%2Frs%3DAHpOoo8JInlRP_yLzwScb00AozrrUS6gJg%2Fm%3D__features__ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base target="_blank">--><base href="." target="_blank">
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Homepage</title>
+    <link rel="stylesheet" href="./all.min.css">
+    <style>
+        /* Base Setup: Dynamic Background Applied to Body */
+        body {
+            font-family: 'Roboto', 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab); 
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .main-wrapper {
+            max-width: 900px;
+            width: 100%;
+            padding: 20px; 
+        }
+        
+        /* 1. WELCOME MESSAGE STYLING */
+        .welcome-message-container {
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            background: rgba(26, 46, 78, 0.9); 
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            border-bottom: 5px solid #28a745; 
+        }
+        
+        .welcome-message-container h1 {
+            color: #ffffff;
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .welcome-message-container i {
+            font-size: 3rem;
+            margin-right: 15px;
+            color: #ffc107; 
+        }
+
+        /* 2. NEWS TICKER STYLING */
+        .news-ticker-container {
+            background-color: #1a1a2e;
+            color: white; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            overflow: hidden; display: flex; align-items: center; margin-bottom: 30px;
+        }
+
+        .ticker-label { color: #ffc107; font-weight: 700; margin-right: 20px; flex-shrink: 0; font-size: 1.1rem; border-right: 2px solid rgba(255, 255, 255, 0.3); padding-right: 20px; }
+        .ticker-wrap-outer { flex-grow: 1; overflow: hidden; }
+        .ticker-wrap { display: inline-block; white-space: nowrap; padding-left: 100%; animation: moveText 30s linear infinite; }
+        .ticker-content { font-size: 1.25rem; font-weight: 500; color: #ffffff; padding-right: 15px; }
+
+        @keyframes moveText { 0% { transform: translate(0, 0); } 100% { transform: translate(-100%, 0); } }
+
+        /* 3. PROFILE CARD STYLING */
+        .profile-card {
+            background: rgba(255, 255, 255, 0.95); padding: 40px; border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease; margin-bottom: 40px;
+            backdrop-filter: blur(5px); border: 1px solid rgba(255, 255, 255, 0.6); 
+        }
+
+        .profile-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.25); }
+        .profile-content-wrapper { display: flex; gap: 40px; align-items: flex-start; }
+        .profile-photo-block { flex-shrink: 0; text-align: center; width: 200px; }
+        .profile-img { width: 100%; max-width: 180px; height: 180px; border-radius: 8px; border: 4px solid #e73c7e; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); transition: transform 0.3s ease; }
+        
+        /* *** H1 changed to H2 *** */
+        .profile-photo-block h2 { color: #1a1a2e; font-size: 1.8rem; font-weight: 700; margin-top: 15px; margin-bottom: 5px; } 
+        .profile-photo-block h3 { color: #ee7752; font-size: 1rem; font-weight: 600; margin: 0; padding-bottom: 15px; border-bottom: 2px solid #23a6d5; }
+        
+        .content-area { flex-grow: 1; }
+        .content-section { text-align: justify; font-size: 1.15rem; line-height: 1.8; color: #34495e; }
+        
+        .profile-details ul li .icon { color: #e73c7e; margin-right: 15px; font-size: 1.3rem; line-height: 1.7; flex-shrink: 0; }
+        .profile-details ul li strong { color: #1a1a2e; font-weight: 700; margin-right: 8px; display: inline-block; }
+        
+        /* 4. ACTION BUTTONS STYLING */
+        .button-grid {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; padding: 20px 0;
+        }
+
+        .action-card {
+            background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); transition: all 0.3s ease;
+            text-align: center; text-decoration: none; padding: 25px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+        }
+
+        .action-card:hover { transform: translateY(-8px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); background: rgba(255, 255, 255, 1); }
+        .action-card .icon-large { background: linear-gradient(45deg, #e73c7e, #23a6d5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .action-card:hover .card-text { color: #ee7752; }
+        
+        /* MEDIA QUERIES */
+        @media (max-width: 768px) {
+            .profile-content-wrapper { flex-direction: column; gap: 20px; }
+            .profile-card { padding: 25px 20px; }
+            .button-grid { grid-template-columns: 1fr; gap: 20px; }
+            .welcome-message-container h1 { font-size: 2rem; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        
+        <div class="welcome-message-container">
+            <h1 style="display:flex; align-items:center; justify-content:center;">
+                <i class="fas fa-terminal"></i> Welcome To Computer Science
+            </h1>
+        </div>
+        
+        <div class="news-ticker-container">
+            <div class="ticker-label">
+                <i class="fas fa-bullhorn"></i> URGENT UPDATE:
+            </div>
+            <div class="ticker-wrap-outer">
+                <div class="ticker-wrap">
+                    <span class="ticker-content">
+                        ....
+
+
+
+
+
+
+
+
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        ....
+
+
+
+
+
+                    </span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="profile-card">
+            <div class="profile-content-wrapper">
+                
+                <div class="profile-photo-block">
+                    <img src="./224229637-984803125617606-6806241068538872933-n.jpg" alt="Anindya Das Profile" class="profile-img">
+                    
+                    <h2 class="name">Anindya Das</h2> <h3 class="title">Computer Science Educator</h3>
+                </div>
+
+                <div class="content-area">
+                    <div class="content-section">
+                        <p>
+                            Anindya Das is a highly dedicated educator with extensive experience in teaching Computer Science. With a deep passion for both technology and education, he consistently inspires students in the field of computer science.
+                        </p>
+                        <div class="profile-details">
+                            <ul>
+                                <li><span class="icon"><i class="fas fa-certificate"></i></span> <strong>Expertise:</strong> <span>Specialist in CAIE O &amp; A Level Computer Science.</span></li>
+                                <li><span class="icon"><i class="fas fa-comments"></i></span> <strong>Teaching Style:</strong> <span>Simplifies complex concepts with real-world examples and hands-on demonstrations.</span></li>
+                                <li><span class="icon"><i class="fas fa-cogs"></i></span> <strong>Focus:</strong> <span>Blends theory with practice to build strong problem-solving skills.</span></li>
+                                <li><span class="icon"><i class="fas fa-star"></i></span> <strong>Goal:</strong> <span>Dedicated to ensuring student success in exams and fostering a genuine passion for technology.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="button-grid">
+            
+            <a href="https://sites.google.com/view/anindyasir/admission-form" class="action-card" style="grid-column: 1 / -1; border-top: 5px solid #6f42c1;">
+                <i class="fas fa-user-plus icon-large" style="font-size: 2.5rem; margin-bottom: 5px; background: linear-gradient(45deg, #6f42c1, #e73c7e); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"></i>
+                <span class="card-text" style="font-size: 1.3rem; font-weight: 700;">Admission Form</span>
+            </a>
+            <a href="https://sites.google.com/view/anindyasir/about-me" class="action-card">
+                <i class="fas fa-user-tie icon-large"></i>
+                <span class="card-text">About Me</span>
+            </a>
+            
+            <a href="https://sites.google.com/view/anindyasir/notice" class="action-card" style="border-left: 5px solid #23d5ab;">
+                <i class="fas fa-scroll icon-large" style="background: linear-gradient(45deg, #23d5ab, #23a6d5);"></i>
+                <span class="card-text">Notice</span>
+            </a>
+            
+            <a href="https://sites.google.com/view/anindyasir/results" class="action-card" style="border-bottom: 5px solid #ffc107;">
+                <i class="fas fa-poll-h icon-large" style="background: linear-gradient(45deg, #ffc107, #ee7752);"></i>
+                <span class="card-text">O Level Mock Result</span>
+            </a>
+            
+            <a href="https://sites.google.com/view/anindyasir/contact-us" class="action-card" style="border-right: 5px solid #e73c7e;">
+                <i class="fas fa-headset icon-large" style="background: linear-gradient(45deg, #e73c7e, #ee7752);"></i>
+                <span class="card-text">Contact With Us</span>
+            </a>
+            
+        </div>
+        
+    </div>
+
+
+</body></html>
